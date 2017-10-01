@@ -18,10 +18,11 @@
 
   http://www.arduino.cc/en/Tutorial/Blink
 */
-int led = 9;
-int high = 255;
-int low = 80;
-int uTime = 240;
+int led = 9;          // the spot on the Ardunio where I plugged my LED in
+int high = 255;       // high brightness level that the LED will become when high is used in the code
+int low = 80;         // low brightness level that the LED will become when low is used in the code
+int uTime = 240;      // the pace that the code will be read
+
 
 // the setup function runs once when you press reset or power the board
 void setup() {
